@@ -1,7 +1,10 @@
 package com.cleancode;
 
+import com.cleancode.chapter2.Minesweeper;
+
 public class App {
+
     public static void main(String[] args) {
-        System.out.println("Hello World :)");
+        new Minesweeper().getFlaggedCells2().forEach(System.out::println);
     }
 }
